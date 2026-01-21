@@ -1,11 +1,12 @@
-import { Observability, DefaultExporter, CloudExporter, SensitiveDataFilter } from '@mastra/observability';
 import { Mastra } from '@mastra/core/mastra';
 import { LibSQLStore } from '@mastra/libsql';
 import { PinoLogger } from '@mastra/loggers';
+import { CloudExporter, DefaultExporter, Observability, SensitiveDataFilter } from '@mastra/observability';
+import { candidateReportAgent } from './agents/candidate-report-agent';
 import { codingAgent } from './agents/coding-agent';
 
 export const mastra = new Mastra({
-  agents: { codingAgent },
+  agents: { codingAgent, candidateReportAgent },
   storage: new LibSQLStore({ id: 'mastra-storage', url: 'file:../../mastra.db' }),
   logger: new PinoLogger({
     name: 'Mastra',

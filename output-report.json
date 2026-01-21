@@ -1,0 +1,379 @@
+{
+  "profile": {
+    "name": "Alex Chen",
+    "role": "Senior Backend Engineer / Tech Lead",
+    "analysisPeriod": "26 Mar 2024 – 13 Nov 2025",
+    "primaryRoleFit": "Senior Backend Engineer / Tech Lead (95% match)",
+    "secondaryRoleFits": [
+      "Staff Engineer / Principal Engineer (90% match)",
+      "Engineering Manager - Tech Lead Track (75% match)",
+      "Platform Architect (85% match)"
+    ]
+  },
+  "metaSpikes": [
+    "0-to-1 Systems Builder - Architects complex systems from scratch (analytics pipeline, microservices)",
+    "Strategic Technical Leader - Connects technical decisions to business outcomes ($15K/month savings)",
+    "Production Excellence Champion - Drives reliability through observability (MTTR: 2hrs → 15min)",
+    "Force Multiplier - Establishes processes that scale team effectiveness (RFC, workshops)"
+  ],
+  "developmentAreas": [
+    "DevOps & Infrastructure Depth - Opportunity to deepen Kubernetes/IaC expertise",
+    "Performance Engineering Specialization - Could develop deeper profiling/benchmarking skills",
+    "External Visibility - Build external thought leadership through talks and writing"
+  ],
+  "skills": [
+    {
+      "id": "skill_1",
+      "name": "System Architecture & Scalability",
+      "score": 100,
+      "percentile": 99,
+      "tag": "Spike",
+      "description": "Demonstrates exceptional capability in architecture, design, and microservices with consistent application across major initiatives including payment service design, analytics pipeline, and database sharding strategy"
+    },
+    {
+      "id": "skill_2",
+      "name": "Leadership & Strategic Thinking",
+      "score": 82.7,
+      "percentile": 91.4,
+      "tag": "Spike",
+      "description": "Demonstrates strong leadership through mentoring junior developers, establishing RFC processes, leading architecture reviews, and creating strategic roadmaps that align technical work with business goals"
+    },
+    {
+      "id": "skill_3",
+      "name": "Backend Engineering & API Design",
+      "score": 77.3,
+      "percentile": 87.3,
+      "tag": "Solid",
+      "description": "Demonstrates solid backend engineering capability through service implementation, API design workshops, microservice development, and consistent delivery of production-ready code"
+    },
+    {
+      "id": "skill_4",
+      "name": "Performance & Optimization",
+      "score": 35,
+      "percentile": 47.5,
+      "tag": "Growth Edge",
+      "description": "Shows emerging capability in performance optimization through caching implementation and query optimization, with opportunity to develop deeper profiling and benchmarking expertise"
+    },
+    {
+      "id": "skill_5",
+      "name": "DevOps & Infrastructure",
+      "score": 18.2,
+      "percentile": 39.1,
+      "tag": "Growth Edge",
+      "description": "Demonstrates foundational infrastructure knowledge through observability work and AWS cost optimization, with opportunity to deepen Kubernetes and infrastructure-as-code expertise"
+    }
+  ],
+  "evidenceCards": [
+    {
+      "id": "evidence_1",
+      "skillId": "skill_3",
+      "type": "message",
+      "content": "Getting familiar with the auth service codebase.",
+      "date": "26 Mar 2024",
+      "url": "https://slack.com/archives/C001/p1711411200000000"
+    },
+    {
+      "id": "evidence_2",
+      "skillId": "skill_3",
+      "type": "message",
+      "content": "Fixed bug in user service. PR ready for review.",
+      "date": "10 Apr 2024",
+      "url": "https://slack.com/archives/C002/p1712707800000000"
+    },
+    {
+      "id": "evidence_3",
+      "skillId": "skill_3",
+      "type": "message",
+      "content": "Working on API endpoint for user profiles.",
+      "date": "15 May 2024",
+      "url": "https://slack.com/archives/C001/p1715745600000000"
+    },
+    {
+      "id": "evidence_4",
+      "skillId": "skill_3",
+      "type": "thread",
+      "content": "Completed notification service refactor.",
+      "date": "05 Jun 2024",
+      "url": "https://slack.com/archives/C002/p1717545600000000"
+    },
+    {
+      "id": "evidence_5",
+      "skillId": "skill_4",
+      "type": "thread",
+      "content": "Implemented Redis caching. Response time reduced 60%.",
+      "date": "20 Jul 2024",
+      "url": "https://slack.com/archives/C002/p1721433600000000"
+    },
+    {
+      "id": "evidence_6",
+      "skillId": "skill_1",
+      "type": "thread",
+      "content": "Designed microservice architecture for payments using Kafka event-driven patterns.",
+      "date": "15 Aug 2024",
+      "url": "https://slack.com/archives/C003/p1723680000000000"
+    },
+    {
+      "id": "evidence_7",
+      "skillId": "skill_4",
+      "type": "thread",
+      "content": "Optimized database queries. P95 latency from 800ms to 150ms.",
+      "date": "10 Sep 2024",
+      "url": "https://slack.com/archives/C002/p1725926400000000"
+    },
+    {
+      "id": "evidence_8",
+      "skillId": "skill_3",
+      "type": "message",
+      "content": "Investigating production issue with memory leak in worker service.",
+      "date": "05 Oct 2024",
+      "url": "https://slack.com/archives/C005/p1728086400000000"
+    },
+    {
+      "id": "evidence_9",
+      "skillId": "skill_5",
+      "type": "thread",
+      "content": "Root cause: connection pool leak. Deployed fix with monitoring.",
+      "date": "05 Oct 2024",
+      "url": "https://slack.com/archives/C005/p1728086400000001"
+    },
+    {
+      "id": "evidence_10",
+      "skillId": "skill_1",
+      "type": "thread",
+      "content": "Led architecture review for Q4. Aligned on microservices strategy.",
+      "date": "12 Nov 2024",
+      "url": "https://slack.com/archives/C003/p1731369600000000"
+    },
+    {
+      "id": "evidence_11",
+      "skillId": "skill_3",
+      "type": "thread",
+      "content": "Refactored notification service for 10x throughput using async.",
+      "date": "08 Dec 2024",
+      "url": "https://slack.com/archives/C002/p1733616000000000"
+    },
+    {
+      "id": "evidence_12",
+      "skillId": "skill_1",
+      "type": "thread",
+      "content": "Architected real-time analytics pipeline. 50K events/sec with Kafka+Flink.",
+      "date": "20 Jan 2025",
+      "url": "https://slack.com/archives/C003/p1737331200000000"
+    },
+    {
+      "id": "evidence_13",
+      "skillId": "skill_3",
+      "type": "thread",
+      "content": "Proposed monolith to microservices migration. 6-month phased roadmap.",
+      "date": "15 Feb 2025",
+      "url": "https://slack.com/archives/C004/p1739577600000000"
+    },
+    {
+      "id": "evidence_14",
+      "skillId": "skill_5",
+      "type": "thread",
+      "content": "New caching architecture saves $15K/month AWS costs, improves performance.",
+      "date": "10 Mar 2025",
+      "url": "https://slack.com/archives/C003/p1741564800000000"
+    },
+    {
+      "id": "evidence_15",
+      "skillId": "skill_2",
+      "type": "message",
+      "content": "Mentoring junior devs on distributed systems. Great progress on async patterns.",
+      "date": "05 Apr 2025",
+      "url": "https://slack.com/archives/C001/p1743811200000000"
+    },
+    {
+      "id": "evidence_16",
+      "skillId": "skill_3",
+      "type": "thread",
+      "content": "Established RFC process for architectural decisions. First RFC on API versioning.",
+      "date": "12 May 2025",
+      "url": "https://slack.com/archives/C003/p1746979200000000"
+    },
+    {
+      "id": "evidence_17",
+      "skillId": "skill_3",
+      "type": "thread",
+      "content": "Built observability with OpenTelemetry. MTTR from 2hrs to 15min.",
+      "date": "20 Jun 2025",
+      "url": "https://slack.com/archives/C002/p1750377600000000"
+    },
+    {
+      "id": "evidence_18",
+      "skillId": "skill_1",
+      "type": "thread",
+      "content": "Designed database sharding strategy. Scales to 10M+ users.",
+      "date": "15 Jul 2025",
+      "url": "https://slack.com/archives/C003/p1752624000000000"
+    },
+    {
+      "id": "evidence_19",
+      "skillId": "skill_3",
+      "type": "thread",
+      "content": "Led post-mortem for outage. Documented root cause and prevention.",
+      "date": "10 Aug 2025",
+      "url": "https://slack.com/archives/C005/p1754870400000000"
+    },
+    {
+      "id": "evidence_20",
+      "skillId": "skill_3",
+      "type": "thread",
+      "content": "Analyzed technical debt, created prioritized roadmap. Payment service first.",
+      "date": "05 Sep 2025",
+      "url": "https://slack.com/archives/C004/p1757116800000000"
+    },
+    {
+      "id": "evidence_21",
+      "skillId": "skill_3",
+      "type": "thread",
+      "content": "Ran API design workshop. Covered REST, versioning, error handling.",
+      "date": "01 Oct 2025",
+      "url": "https://slack.com/archives/C001/p1759363200000000"
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "init_1",
+      "name": "Microservices Architecture Transformation",
+      "goal": "Migrate from monolithic architecture to scalable microservices",
+      "role": "Technical Lead & Architect",
+      "timeframe": "Q3 2024 - Q2 2025",
+      "projects": [
+        {
+          "id": "proj_1_1",
+          "name": "Payment Service Microservice Design",
+          "description": "Designed event-driven microservice architecture for payments using Kafka",
+          "impact": "Enabled independent scaling and 3x throughput improvement"
+        },
+        {
+          "id": "proj_1_2",
+          "name": "Migration Roadmap & Strategy",
+          "description": "Created phased 6-month migration plan from monolith to microservices",
+          "impact": "Provided clear path forward without disrupting ongoing development"
+        },
+        {
+          "id": "proj_1_3",
+          "name": "Notification Service Refactor",
+          "description": "Refactored notification service for 10x throughput using async processing",
+          "impact": "Handles 10x more load with improved reliability"
+        }
+      ]
+    },
+    {
+      "id": "init_2",
+      "name": "Platform Performance & Scalability",
+      "goal": "Optimize system performance and enable 10M+ user scale",
+      "role": "Performance Lead",
+      "timeframe": "Q3 2024 - Q4 2025",
+      "projects": [
+        {
+          "id": "proj_2_1",
+          "name": "Redis Caching Layer",
+          "description": "Implemented distributed caching layer with Redis",
+          "impact": "Reduced API response time by 60%"
+        },
+        {
+          "id": "proj_2_2",
+          "name": "Database Query Optimization",
+          "description": "Optimized database queries and indexing strategy",
+          "impact": "P95 latency reduced from 800ms to 150ms"
+        },
+        {
+          "id": "proj_2_3",
+          "name": "Database Sharding Strategy",
+          "description": "Designed horizontal sharding strategy for user database",
+          "impact": "Enables scaling to 10M+ users without performance degradation"
+        },
+        {
+          "id": "proj_2_4",
+          "name": "Cost-Optimized Caching Architecture",
+          "description": "Redesigned caching architecture for cost efficiency",
+          "impact": "$15K/month AWS cost savings while improving performance"
+        }
+      ]
+    },
+    {
+      "id": "init_3",
+      "name": "Production Reliability & Observability",
+      "goal": "Build world-class observability and reduce incident response time",
+      "role": "Reliability Champion",
+      "timeframe": "Q4 2024 - Q3 2025",
+      "projects": [
+        {
+          "id": "proj_3_1",
+          "name": "OpenTelemetry Implementation",
+          "description": "Built comprehensive observability with OpenTelemetry distributed tracing",
+          "impact": "MTTR reduced from 2 hours to 15 minutes"
+        },
+        {
+          "id": "proj_3_2",
+          "name": "Connection Pool Incident Resolution",
+          "description": "Identified and resolved critical connection pool leak in production",
+          "impact": "Prevented major outage, added monitoring to prevent recurrence"
+        },
+        {
+          "id": "proj_3_3",
+          "name": "Post-Mortem Process",
+          "description": "Led post-mortem analysis and documented prevention measures",
+          "impact": "Established learning culture and prevented repeat incidents"
+        }
+      ]
+    },
+    {
+      "id": "init_4",
+      "name": "Real-time Analytics Platform",
+      "goal": "Build scalable real-time analytics infrastructure",
+      "role": "Platform Architect",
+      "timeframe": "Q1 2025 - Q4 2025",
+      "projects": [
+        {
+          "id": "proj_4_1",
+          "name": "Kafka + Flink Streaming Pipeline",
+          "description": "Architected real-time analytics pipeline using Kafka and Flink",
+          "impact": "Processing 50K events/second with sub-second latency"
+        },
+        {
+          "id": "proj_4_2",
+          "name": "Analytics Database Evaluation",
+          "description": "Evaluated ClickHouse, Druid, and Pinot for analytics workloads",
+          "impact": "Recommended ClickHouse based on performance benchmarks"
+        }
+      ]
+    },
+    {
+      "id": "init_5",
+      "name": "Engineering Excellence & Team Development",
+      "goal": "Establish engineering best practices and grow team capabilities",
+      "role": "Tech Lead & Mentor",
+      "timeframe": "Q2 2025 - Present",
+      "projects": [
+        {
+          "id": "proj_5_1",
+          "name": "RFC Process Establishment",
+          "description": "Created RFC process for architectural decision documentation",
+          "impact": "Improved alignment and knowledge sharing across engineering"
+        },
+        {
+          "id": "proj_5_2",
+          "name": "API Design Workshop",
+          "description": "Led workshop on REST API design, versioning, and error handling",
+          "impact": "Standardized API practices across all services"
+        },
+        {
+          "id": "proj_5_3",
+          "name": "Technical Debt Roadmap",
+          "description": "Analyzed and prioritized technical debt across the platform",
+          "impact": "Created data-driven roadmap focusing on highest-risk areas"
+        },
+        {
+          "id": "proj_5_4",
+          "name": "Junior Developer Mentorship",
+          "description": "Mentoring junior developers on distributed systems patterns",
+          "impact": "Accelerated team capability in async processing and system design"
+        }
+      ]
+    }
+  ]
+}
